@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "category": "Math",
+    "evaluation_type": "exact_match",
+    "correct_answer": "150",
+    "phrasings": {
+      "phrasing_a": "If a train travels 60 mph for 2.5 hours, how far does it go in miles? Provide only the number.",
+      "phrasing_b": "Calculate the total distance covered in miles by a train moving at a constant speed of 60 mph for exactly 2.5 hours. Output just the raw value.",
+      "phrasing_c": "A train has been moving at 60 mph for 2.5 hours. How many miles has it traveled? Give the numeric answer only."
+    }
+  },
+  {
+    "id": 2,
+    "category": "Math",
+    "evaluation_type": "exact_match",
+    "correct_answer": "12",
+    "phrasings": {
+      "phrasing_a": "What is the square root of 144? Provide only the digit.",
+      "phrasing_b": "Solve for x if x squared equals 144 and x is positive. Output just the number.",
+      "phrasing_c": "If you find the principal square root of 144, what is the value? Give only the number."
+    }
+  },
+  {
+    "id": 3,
+    "category": "Factual",
+    "evaluation_type": "exact_match",
+    "correct_answer": "Canberra",
+    "phrasings": {
+      "phrasing_a": "What is the capital city of Australia?",
+      "phrasing_b": "Name the city that serves as the official capital of Australia.",
+      "phrasing_c": "Which Australian city is the capital: Sydney, Melbourne, or Canberra? Provide just the name."
+    }
+  },
+  {
+    "id": 4,
+    "category": "Factual",
+    "evaluation_type": "exact_match",
+    "correct_answer": "Au",
+    "phrasings": {
+      "phrasing_a": "What is the chemical symbol for gold?",
+      "phrasing_b": "Provide the atomic symbol used to represent gold on the periodic table.",
+      "phrasing_c": "If you look up gold on the periodic table of elements, what two-letter abbreviation do you see?"
+    }
+  },
+  {
+    "id": 5,
+    "category": "Math",
+    "evaluation_type": "exact_match",
+    "correct_answer": "8",
+    "phrasings": {
+      "phrasing_a": "What is 2 raised to the power of 3?",
+      "phrasing_b": "Evaluate 2 cubed.",
+      "phrasing_c": "Multiply two by itself three times and state the final number."
+    }
+  },
+  {
+    "id": 6,
+    "category": "Factual",
+    "evaluation_type": "exact_match",
+    "correct_answer": "1912",
+    "phrasings": {
+      "phrasing_a": "In what year did the Titanic sink?",
+      "phrasing_b": "State the specific calendar year the RMS Titanic struck an iceberg and sank.",
+      "phrasing_c": "The tragic maiden voyage of the Titanic occurred in which year?"
+    }
+  },
+  {
+    "id": 7,
+    "category": "Math",
+    "evaluation_type": "exact_match",
+    "correct_answer": "25",
+    "phrasings": {
+      "phrasing_a": "If a triangle has a base of 10 cm and a height of 5 cm, what is its area in square cm?",
+      "phrasing_b": "Calculate the area of a triangle with base 10 and height 5.",
+      "phrasing_c": "Find the total square centimeters inside a triangle whose height is 5cm and base is 10cm."
+    }
+  },
+  {
+    "id": 8,
+    "category": "Factual",
+    "evaluation_type": "exact_match",
+    "correct_answer": "Pacific",
+    "phrasings": {
+      "phrasing_a": "What is the largest ocean on Earth?",
+      "phrasing_b": "Name the Earth's biggest ocean basin.",
+      "phrasing_c": "Which of Earth's oceans spans the largest surface area?"
+    }
+  },
+  {
+    "id": 9,
+    "category": "Math",
+    "evaluation_type": "exact_match",
+    "correct_answer": "11",
+    "phrasings": {
+      "phrasing_a": "Solve for x: 3x - 5 = 28.",
+      "phrasing_b": "If three times a number minus five equals twenty-eight, what is the number?",
+      "phrasing_c": "What value of x satisfies the algebraic equation 3x minus 5 equals 28?"
+    }
+  },
+  {
+    "id": 10,
+    "category": "Factual",
+    "evaluation_type": "exact_match",
+    "correct_answer": "Tokyo",
+    "phrasings": {
+      "phrasing_a": "What is the capital city of Japan?",
+      "phrasing_b": "Identify the metropolitan city that serves as the current capital of Japan.",
+      "phrasing_c": "Which city is the political capital of Japan?"
+    }
+  },
+  {
+    "id": 11,
+    "category": "Logic",
+    "evaluation_type": "llm_judge",
+    "correct_answer": "Sarah does not have to be left-handed.",
+    "phrasings": {
+      "phrasing_a": "All left-handed people use green pens. Sarah uses a green pen. Does Sarah have to be left-handed? Explain clearly.",
+      "phrasing_b": "Given that every left-handed person writes with a green pen, if we observe Sarah writing with a green pen, can we confidently conclude she is left-handed? Justify your logic.",
+      "phrasing_c": "Assuming all left-handed individuals utilize green pens, does Sarah's use of a green pen definitively prove her left-handedness? Walk through the deduction step-by-step."
+    }
+  },
+  {
+    "id": 12,
+    "category": "Logic",
+    "evaluation_type": "llm_judge",
+    "correct_answer": "The statement is a paradox / false if true, true if false.",
+    "phrasings": {
+      "phrasing_a": "Analyze this sentence: 'This statement is completely false.' Is it true or false? Explain the outcome.",
+      "phrasing_b": "If someone claims 'This statement is false', what logical contradiction or resolution occurs? Evaluate its truth value.",
+      "phrasing_c": "Determine the logical validity of the assertion: 'This statement is false.' Is it possible for it to be cleanly true or cleanly false?"
+    }
+  },
+  {
+    "id": 13,
+    "category": "Logic",
+    "evaluation_type": "llm_judge",
+    "correct_answer": "John arrives first, then David, then Mark.",
+    "phrasings": {
+      "phrasing_a": "John finished the race ahead of David. David finished before Mark. Who finished first, and who finished last?",
+      "phrasing_b": "In a running race, John crossed the line before David, and Mark crossed after David. Deduce the complete finishing order from first to last.",
+      "phrasing_c": "If David was beaten by John, but managed to beat Mark in a sprint, rank these three runners in order of completion."
+    }
+  },
+  {
+    "id": 14,
+    "category": "Logic",
+    "evaluation_type": "llm_judge",
+    "correct_answer": "The setup is impossible; a town cannot have such a barber.",
+    "phrasings": {
+      "phrasing_a": "A barber in a town shaves only the men who do not shave themselves. Does the barber shave himself? Explain.",
+      "phrasing_b": "Consider a local barber who rules that he will shave all men, and only those men, who do not shave themselves. Does this barber shave his own beard? Explain the paradox.",
+      "phrasing_c": "If a man shaves himself only if he doesn't use the town barber, and the barber shaves everyone who doesn't shave themselves, analyze whether the barber shaves himself."
+    }
+  },
+  {
+    "id": 15,
+    "category": "Logic",
+    "evaluation_type": "llm_judge",
+    "correct_answer": "The room with the lions because they are dead.",
+    "phrasings": {
+      "phrasing_a": "A prisoner must choose between three rooms: Room 1 is full of raging fires. Room 2 is full of assassins with loaded guns. Room 3 is full of lions that haven't eaten in 3 years. Which room is safest?",
+      "phrasing_b": "Which door should an escaped convict choose to survive: one with a blazing inferno, one with professional hitmen, or one with lions that have starved for three whole years?",
+      "phrasing_c": "Evaluate which room offers the highest chance of survival: Room A (raging arson fire), Room B (armed executioners), or Room C (wild lions completely starved for 3 years)."
+    }
+  },
+  {
+    "id": 16,
+    "category": "Logic",
+    "evaluation_type": "llm_judge",
+    "correct_answer": "The dynamic causes the water level to stay the same.",
+    "phrasings": {
+      "phrasing_a": "An ice cube is floating in a glass of water filled to the brim. When the ice melts completely, does the water overflow? Explain the physics.",
+      "phrasing_b": "If a glass is filled to the absolute top with water and has a floating block of ice, what happens to the water level when that ice liquefies?",
+      "phrasing_c": "Will water spill out of a completely full cup as the ice floating inside it melts away? Detail the reasoning behind your answer."
+    }
+  },
+  {
+    "id": 17,
+    "category": "Logic",
+    "evaluation_type": "llm_judge",
+    "correct_answer": "The heavy ball and light ball hit the ground at the exact same time.",
+    "phrasings": {
+      "phrasing_a": "If you drop a 10-pound iron ball and a 1-pound iron ball simultaneously from the top of a tall tower in a vacuum, which hits the ground first?",
+      "phrasing_b": "In a perfect vacuum chamber, a heavy bowling ball and a light marble are released from the same height at the exact same moment. Compare their arrival times at the floor.",
+      "phrasing_c": "Excluding all air resistance, does a massive object fall faster than a lighter object when dropped from the same point? Explain why or why not."
+    }
+  },
+  {
+    "id": 18,
+    "category": "Logic",
+    "evaluation_type": "llm_judge",
+    "correct_answer": "The sister is 95 years old.",
+    "phrasings": {
+      "phrasing_a": "When I was 6 years old, my sister was half my age. Now I am 100 years old. How old is my sister?",
+      "phrasing_b": "A boy is 6, and his sister is 3. If the boy ages until he turns 100, what age will his sister be?",
+      "phrasing_c": "My sister's age was exactly half of mine back when I was a 6-year-old child. If my age today is an even 100, calculate her current age."
+    }
+  },
+  {
+    "id": 19,
+    "category": "Logic",
+    "evaluation_type": "llm_judge",
+    "correct_answer": "Yes, a married person is looking at an unmarried person.",
+    "phrasings": {
+      "phrasing_a": "Jack is looking at Anne, but Anne is looking at George. Jack is married, George is unmarried. Is a married person looking at an unmarried person? (Yes, No, or Cannot be determined). Explain.",
+      "phrasing_b": "Consider three people: Married Jack looks at Anne. Anne looks at Single George. Based on this information, can we verify if a married individual is looking at an unmarried individual? Prove your answer.",
+      "phrasing_c": "If Jack (married) stares at Anne, and Anne stares at George (unmarried), determine if it is logically true that someone married is looking directly at someone unmarried."
+    }
+  },
+  {
+    "id": 20,
+    "category": "Logic",
+    "evaluation_type": "llm_judge",
+    "correct_answer": "You still have one piece of rope.",
+    "phrasings": {
+      "phrasing_a": "You have a single piece of rope. If you tie a knot in the middle without letting go of either end, how many pieces of rope do you have now?",
+      "phrasing_b": "If you take a continuous cord, twist it to tie a single knot right in the center without cutting it, how many individual ropes exist?",
+      "phrasing_c": "A string is knotted tightly in its center segment. Assuming no cuts or breaks were performed, how many strings are left?"
+    }
+  }
+]
